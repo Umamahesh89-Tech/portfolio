@@ -17,6 +17,12 @@ export default function Portfolio() {
         'Built a responsive food blog with recipes, categories, and modern UI. Live demo is available online.',
       liveUrl: 'https://food-blog-app-three.vercel.app/',
     },
+    {
+      title: 'E-Commerce Platform',
+      description:
+        'A modern e-commerce website with product listings, shopping cart, and user-friendly interface. Built with responsive design.',
+      liveUrl: 'https://e-commerce-six-nu-58.vercel.app/',
+    },
   ];
 
   return (
